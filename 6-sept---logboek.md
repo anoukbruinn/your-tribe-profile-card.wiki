@@ -1,2 +1,1 @@
-Welcome to the your-tribe-profile-card wiki!
-# ## ### jk
+toevoegingen aan mijn visitekaartje
