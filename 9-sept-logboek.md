@@ -1,0 +1,1 @@
+Vandaag een workshop gehad over hoe een checkpoint gaat en hoe ik dit moet regelen. ik ga er voor zorgen dat de inhoud een goede structuur heeft zodat mijn werk makkelijk te vinden is. 
